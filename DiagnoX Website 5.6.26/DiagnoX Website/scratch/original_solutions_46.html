@@ -1,0 +1,47 @@
+Created At: 2026-06-02T12:38:52Z
+Completed At: 2026-06-02T12:38:52Z
+File Path: `file:///d:/DiagnoX%20Startup/Website/latest%2031.5.26%20corrected%20sarvesh/latest%2030.5.26%20corrected/kalai%20zip-modifiedd%20sem/kalai%20zip-mod/supabase-init.js`
+Total Lines: 39
+Total Bytes: 1835
+Showing lines 1 to 39
+The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+1: // Supabase initializer for the static site.
+2: // Replace SUPABASE_URL and SUPABASE_ANON_KEY with your project's values.
+3: (async () => {
+4:   // TODO: replace these placeholders with your Supabase project URL and anon key
+5:   // Use the project base URL (no /rest/v1 path) for createClient
+6:   const SUPABASE_URL = 'https://hnhzbeqepomoxwprfdli.supabase.co';
+7:   const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhuaHpiZXFlcG9tb3h3cHJmZGxpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODAzNzAxMTEsImV4cCI6MjA5NTk0NjExMX0.Ttnzawmlx2dNXrmUoRNfsthcbrhjpFZg7Km7nOqcnog';
+8: 
+9:   try {
+10:     const { createClient } = await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm');
+11:     window.supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+12: 
+13:     // helper to insert leads into a 'leads' table (email, message, created_at)
+14:     window.addLead = async (email, message = '') => {
+15:       if (!window.supabase) throw new Error('Supabase not initialized');
+16:       const payload = { email, message, created_at: new Date().toISOString() };
+17:       const { data, error } = await window.supabase.from('leads').insert([payload]);
+18:       if (error) throw error;
+19:       return data;
+20:     };
+21: 
+22:     // helper to check connectivity / basic read access
+23:     window.checkSupabase = async () => {
+24:       if (!window.supabase) throw new Error('Supabase not initialized');
+25:       try {
+26:         const { data, error, status } = await window.supabase.from('leads').select('id').limit(1);
+27:         if (error) return { ok: false, error, status };
+28:         return { ok: true, data };
+29:       } catch (err) {
+30:         return { ok: false, error: err };
+31:       }
+32:     };
+33: 
+34:     console.log('Supabase initialized (supabase-init.js)');
+35:   } catch (err) {
+36:     console.error('Failed to initialize Supabase:', err);
+37:   }
+38: })();
+39: 
+The above content shows the entire, complete file contents of the requested file.

@@ -1,0 +1,112 @@
+Created At: 2026-06-02T12:50:49Z
+Completed At: 2026-06-02T12:50:49Z
+File Path: `file:///d:/DiagnoX%20Startup/Website/latest%2031.5.26%20corrected%20sarvesh/latest%2030.5.26%20corrected/kalai%20zip-modifiedd%20sem/kalai%20zip-mod/solutions.html`
+Total Lines: 1560
+Total Bytes: 49043
+Showing lines 801 to 1560
+The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+801:       font-weight: 700;
+802:     }
+803: 
+804:     .cy {
+805:       color: #facc15;
+806:       font-weight: 700;
+807:     }
+808: 
+809:     .cb {
+810:       color: #60a5fa;
+811:       font-weight: 700;
+812:     }
+813: 
+814:     .vh-ok {
+815:       color: #4ade80;
+816:       font-size: 10.5px;
+817:       font-weight: 600;
+818:       padding: 5px 0 0;
+819:     }
+820: 
+821:     .vh-meta {
+822:       font-size: 9.5px;
+823:       color: #555;
+824:       margin-top: 8px;
+825:       line-height: 1.75;
+826:     }
+827: 
+828:  
+829: 
+830:     /* Replaced with footer component */
+831: 
+832:     
+833:         /* ─────────────────────────────────────
+834:        SOLUTIONS  (926px tall)
+835:     ───────────────────────────────────── */
+836:         .solutions {
+837:             background: #fff;
+838:             display: flex;
+839:             flex-direction: column;
+840:             align-items: center;
+841:             gap: 0;
+842:             padding: 80px 80px 0;
+843:         }
+844: 
+845:         .section-heading {
+846:             text-align: center;
+847:             display: flex;
+848:             flex-direction: column;
+849:             gap: 16px;
+850:             max-width: 945px;
+851:         }
+852: 
+853:         .section-heading h2 {
+854:             font-family: 'Sora', sans-serif;
+855:             font-weight: 700;
+856:        
+<truncated 33167 bytes>
+1') ? 'tab1' : 'tab';
+1515:       const panelType = btn.classList.contains('tab1') ? 'panel1' : 'panel';
+1516:       
+1517:       // Remove 'on' class from all tabs in this group
+1518:       document.querySelectorAll('#' + groupId + ' .' + tabType).forEach(b => b.classList.remove('on'));
+1519:       btn.classList.add('on');
+1520:       
+1521:       // Get group number (1 or 2)
+1522:       const group = panelId.slice(-1);
+1523:       
+1524:       // Remove 'on' class from all panels in this group
+1525:       document.querySelectorAll('.' + panelType + '[id$="' + group + '"]').forEach(p => p.classList.remove('on'));
+1526:       
+1527:       // Add 'on' class to selected panel
+1528:       document.getElementById(panelId).classList.add('on');
+1529:     }
+1530: 
+1531:     function handleHash() {
+1532:       const hash = window.location.hash;
+1533:       if (!hash) return;
+1534:       const id = hash.substring(1);
+1535:       if (['a1', 'b1', 'c1', 'a2', 'b2', 'c2', 'd2', 'e2'].includes(id)) {
+1536:         const btn = document.querySelector(`button[onclick*="'${id}'"]`);
+1537:         if (btn) {
+1538:           btn.click();
+1539:           const targetEl = document.getElementById(id);
+1540:           if (targetEl) {
+1541:             setTimeout(() => {
+1542:               const offset = 120;
+1543:               const elementPosition = targetEl.getBoundingClientRect().top + window.scrollY;
+1544:               window.scrollTo({
+1545:                 top: elementPosition - offset,
+1546:                 behavior: 'smooth'
+1547:               });
+1548:             }, 100);
+1549:           }
+1550:         }
+1551:       }
+1552:     }
+1553:     window.addEventListener('hashchange', handleHash);
+1554:     window.addEventListener('DOMContentLoaded', handleHash);
+1555:     handleHash();
+1556:   </script>
+1557: 
+1558: </body>
+1559: 
+1560: </html>
+The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.

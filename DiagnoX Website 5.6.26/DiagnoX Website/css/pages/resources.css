@@ -1,0 +1,142 @@
+/* Page: Resources | /css/pages/resources.css */
+
+:root {
+  --color-bg-container: #f2f2f2;
+}
+
+/* ── ARTICLE BANNER ── */
+bl {
+  display: inline-block;
+  margin-top: 240px;
+  margin-left: 160px;
+}
+
+feature img {
+  display: block;
+  width: min(100%, 1000px);
+  height: auto;
+  opacity: 1;
+  margin: 100px auto 0;
+}
+
+.prog {
+  position: inline-block;
+  padding-left: 160px;
+  padding-right: 160px;
+  padding-top: 84px;
+}
+
+p1 {
+  gap: 84px;
+  position: inline-block;
+  padding-left: 0;
+  top: 84px;
+}
+
+/* Recommendation blogs grid layout on resources/blog pages */
+.features {
+  width: 1180px;
+  height: 504px;
+  border-radius: 12px;
+  background-color: var(--color-bg-container, #f2f2f2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 160px;
+  margin-right: 160px;
+  margin-top: 84px;
+  margin-bottom: 120px;
+  box-sizing: border-box;
+}
+
+.features-container {
+  width: 100%;
+  max-width: 1312px;
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* ── RESPONSIVE OVERRIDES ── */
+@media (max-width: 768px) {
+  pad {
+    margin: 10px;
+    width: calc(100% - 20px);
+  }
+
+  bl {
+    font-size: 30px;
+    line-height: 28px;
+    margin-left: 50px;
+  }
+
+  feature img {
+    width: 90%;
+    margin-top: 50px;
+  }
+
+  p1 {
+    font-size: 20px;
+    line-height: 18px;
+    left: var(--z-base);
+    right: var(--z-base);
+    top: 20px;
+    padding: 20px;
+    width: calc(100% - 40px);
+    display: block;
+  }
+
+  .features {
+    width: calc(100% - 40px);
+    height: auto;
+    padding: 20px;
+    margin-left: var(--z-base);
+    margin-right: var(--z-base);
+    margin-top: 50px;
+    margin-bottom: 50px;
+  }
+
+  .feature img {
+    width: 335px;
+    height: 201px;
+    position: relative;
+    z-index: 1;
+    left: 20px;
+  }
+
+  .features-container {
+    flex-direction: column;
+    gap: 20px;
+    left: var(--z-base);
+    top: var(--z-base);
+  }
+
+  .prog {
+    padding: var(--z-base);
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  bl {
+    font-size: 20px;
+    margin-left: 40px;
+    margin-right: 10px;
+    margin-top: 100px;
+  }
+
+  .feature img {
+    width: 110%;
+    margin-top: 40px;
+    margin-left: 60px;
+  }
+
+  .features {
+    width: calc(100% - 30px);
+    padding: 15px;
+    margin-top: 30px;
+    margin-left: 10px;
+  }
+}

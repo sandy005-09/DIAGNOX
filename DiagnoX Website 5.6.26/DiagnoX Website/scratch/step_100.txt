@@ -1,0 +1,115 @@
+Created At: 2026-06-02T12:48:05Z
+Completed At: 2026-06-02T12:48:05Z
+File Path: `file:///d:/DiagnoX%20Startup/Website/latest%2031.5.26%20corrected%20sarvesh/latest%2030.5.26%20corrected/kalai%20zip-modifiedd%20sem/kalai%20zip-mod/solutions.html`
+Total Lines: 1560
+Total Bytes: 49043
+Showing lines 801 to 1100
+The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+801:       font-weight: 700;
+802:     }
+803: 
+804:     .cy {
+805:       color: #facc15;
+806:       font-weight: 700;
+807:     }
+808: 
+809:     .cb {
+810:       color: #60a5fa;
+811:       font-weight: 700;
+812:     }
+813: 
+814:     .vh-ok {
+815:       color: #4ade80;
+816:       font-size: 10.5px;
+817:       font-weight: 600;
+818:       padding: 5px 0 0;
+819:     }
+820: 
+821:     .vh-meta {
+822:       font-size: 9.5px;
+823:       color: #555;
+824:       margin-top: 8px;
+825:       line-height: 1.75;
+826:     }
+827: 
+828:  
+829: 
+830:     /* Replaced with footer component */
+831: 
+832:     
+833:         /* ─────────────────────────────────────
+834:        SOLUTIONS  (926px tall)
+835:     ───────────────────────────────────── */
+836:         .solutions {
+837:             background: #fff;
+838:             display: flex;
+839:             flex-direction: column;
+840:             align-items: center;
+841:             gap: 0;
+842:             padding: 80px 80px 0;
+843:         }
+844: 
+845:         .section-heading {
+846:             text-align: center;
+847:             display: flex;
+848:             flex-direction: column;
+849:             gap: 16px;
+850:             max-width: 945px;
+851:         }
+852: 
+853:         .section-heading h2 {
+854:             font-family: 'Sora', sans-serif;
+855:             font-weight: 700;
+856:        
+<truncated 5766 bytes>
+:         height: 320px;
+1052:       }
+1053: 
+1054:       .tabs {
+1055:         flex-wrap: wrap;
+1056:         border-radius: 14px;
+1057:       }
+1058: 
+1059:       .tab {
+1060:         font-size: 13px;
+1061:         padding: 9px 17px;
+1062:       }
+1063:     }
+1064:   </style>
+1065: </head>
+1066: 
+1067: <body>
+1068: 
+1069:   <!-- NAVBAR (Standardized) -->
+1070:   <div class="navbar-outer">
+1071:     <nav class="navbar" id="mainNav">
+1072:       <div class="nav-logo">
+1073:         <a href="index.html">
+1074:           <img src="pictures/work/Light Logo DiagnoX.png" alt="DiagnoX Logo">
+1075:         </a>
+1076:       </div>
+1077:       <ul class="nav-links">
+1078:         <li><a href="solutions.html" style="background: rgba(0, 0, 0, 0.06);">Solutions</a></li>
+1079:         <li><a href="industries.html">Industries</a></li>
+1080:         <li><a href="blog1.html">Resources</a></li>
+1081:         <li><a href="company.html">Company</a></li>
+1082:       </ul>
+1083:       <a class="nav-btn" href="#contact">
+1084:         Get Early Access
+1085:         <div class="arrow-circle">
+1086:           <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" style="transform: rotate(-45deg);">
+1087:             <path d="M1 7H13M13 7L7 1M13 7L7 13" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+1088:           </svg>
+1089:         </div>
+1090:       </a>
+1091:     </nav>
+1092:   </div>
+1093: 
+1094: 
+1095:   <!-- ══════════ HERO TEXT ══════════ -->
+1096:   <section class="hero-text">
+1097:     <h1>Predict Breakdowns.<br>Gain Complete Fleet Visibility.</h1>
+1098:     <p>DiagnoX combines predictive vehicle intelligence with real-time fleet visibility to prevent failures before they
+1099:       disrupt operations.</p>
+1100:   </section>
+The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.

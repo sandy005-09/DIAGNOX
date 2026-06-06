@@ -1,0 +1,50 @@
+/* Page: Resources | /css/pages/resources.css */
+
+:root {
+  --color-bg-container: #f2f2f2;
+}
+
+/* ── ARTICLE BANNER ── */
+bl {
+  display: inline-block;
+  margin-top: 240px;
+  margin-left: 160px;
+}
+
+feature img {
+  display: block;
+  width: min(100%, 1000px);
+  height: auto;
+  opacity: 1;
+  margin: 100px auto 0;
+}
+
+.prog {
+  position: inline-block;
+  padding-left: 160px;
+  padding-right: 160px;
+  padding-top: 84px;
+}
+
+p1 {
+  gap: 84px;
+  position: inline-block;
+  padding-left: 0;
+  top: 84px;
+}
+
+/* Recommendation blogs grid layout on resources/blog pages */
+.features {
+  width: 1180px;
+  height: 504px;
+  border-radius: 12px;
+  background-color: var(--color-bg-container, #f2f2f2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 160px;
+  margin-right: 160px;
+  margin-top: 84px;
+  margin-bottom: 120px;
+  box-sizing: border-box;
+}
